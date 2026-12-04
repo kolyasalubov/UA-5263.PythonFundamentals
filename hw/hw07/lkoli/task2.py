@@ -1,2 +1,2 @@
-print("task2.py"
+print("areas.py"
       )
